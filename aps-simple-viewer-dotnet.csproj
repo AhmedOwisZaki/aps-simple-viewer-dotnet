@@ -4,8 +4,15 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Autodesk.Authentication" Version="2.0.0" />
-    <PackageReference Include="Autodesk.Forge.Core" Version="4.0.0" />
+    <PackageReference Include="Autodesk.Forge.Core" Version="3.0.0" NoWarn="NU1605" />
+    <PackageReference Include="Autodesk.Forge.DesignAutomation" Version="5.0.0" />
     <PackageReference Include="Autodesk.ModelDerivative" Version="2.0.0" />
     <PackageReference Include="Autodesk.OSS" Version="2.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Exclude DesignAutomation folder - this is a Revit plugin compiled separately -->
+    <Compile Remove="DesignAutomation\**" />
+    <EmbeddedResource Remove="DesignAutomation\**" />
+    <None Remove="DesignAutomation\**" />
   </ItemGroup>
 </Project>

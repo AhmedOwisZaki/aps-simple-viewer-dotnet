@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ApplicationPackage SchemaVersion="1.0" Version="1.0" Description="Link DXF to Revit" Author="APS Basic App">
+  <Components>
+    <RuntimeEntry
+      AppDescription="Link DXF to Revit"
+      AppName="LinkDxfApp"
+      ModuleName="./Contents/LinkDxfApp.dll"
+      RevitPlatform="2025" />
+  </Components>
+</ApplicationPackage>
